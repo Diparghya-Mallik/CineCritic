@@ -74,7 +74,7 @@ http://localhost:8081
    - Host: `localhost`
    - Port: `5432`
    - Username: `postgres`
-   - Password: `12345678`
+   - Password:  `<cant be revealed>`
 
 The required tables will be created automatically when the backend starts.
 
@@ -97,4 +97,4 @@ The required tables will be created automatically when the backend starts.
 
 ## Author
 
-**Ishan Dasgupta**
+**Diparghya Mallik**
